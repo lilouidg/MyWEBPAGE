@@ -1,9 +1,237 @@
-h1 {
-  color: aquamarine;
+/* General Page Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-h2 {
-  color: blueviolet;
+
+html {
+    scroll-behavior: smooth;
 }
-section {
-  color: rgb(205, 182, 227);
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7fc;
+    color: #333;
+}
+
+/* Navigation */
+.site-header {
+    background-color: #16366e;
+    padding: 18px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #b9d8ff;
+}
+
+/* Welcome Section */
+.hero-section {
+    background: linear-gradient(135deg, #16366e, #3979c9);
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.hero-section h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero-section p {
+    margin-bottom: 25px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: white;
+    color: #16366e;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-button:hover {
+    background-color: #dceaff;
+}
+
+/* Content Sections */
+.content-section {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.content-section h2 {
+    color: #2455a4;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.content-section > p {
+    text-align: center;
+}
+
+.section-description {
+    margin-bottom: 30px;
+}
+
+/* Interactive Cards */
+.interactive-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.interaction-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.interaction-card h3 {
+    color: #16366e;
+    margin-bottom: 15px;
+}
+
+.interaction-card p {
+    margin-bottom: 15px;
+}
+
+.interaction-card label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Inputs */
+.interaction-card input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.interaction-card input:focus {
+    outline: 2px solid #3979c9;
+    outline-offset: 2px;
+}
+
+/* Buttons */
+.interaction-card button {
+    background-color: #2455a4;
+    color: white;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.interaction-card button:hover {
+    background-color: #16366e;
+}
+
+/* Live JavaScript Style Change */
+#livePreview {
+    padding: 15px;
+    background-color: #f4f7fc;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+#livePreview.active {
+    background-color: #d9eaff;
+    border: 2px solid #3979c9;
+}
+
+/* Dynamic Project List */
+#projectList {
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+#projectList li {
+    background-color: #f4f7fc;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    overflow-wrap: anywhere;
+}
+
+.remove-button {
+    background-color: #a83232 !important;
+    margin-left: 12px;
+    padding: 7px 12px !important;
+}
+
+.remove-button:hover {
+    background-color: #7c2020 !important;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #16366e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero-section h1 {
+        font-size: 30px;
+    }
+
+    .interactive-grid {
+        grid-template-columns: 1fr;
+    }
 }
